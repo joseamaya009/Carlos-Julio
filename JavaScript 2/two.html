@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nivel 2 - Intermedio</title>
+
+<style>
+.container{
+    background: white;
+    width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+    <!-- 4 -->
+    <h1>4. Contador de clics</h1>
+    <button id="btnContador">Haz clic aquí</button>
+    <p id="contador">Número de clics: 0</p>
+</div>
+
+<div class="container">
+    <!-- 5 -->
+    <h1>5. Lista dinámica</h1>
+    <input type="text" id="itemInput" placeholder="Escribir tarea">
+    <button id="btnAgregar">Agregar</button>
+    <ul id="lista"></ul>
+</div>
+
+<div class="container">
+    <!-- 6 -->
+    <h1>6. Validación de formulario</h1>
+    <form id="miForm">
+        <label>Nombre:<br>
+            <input type="text" id="nombre">
+        </label><br><br>
+        <label>Correo:<br>
+            <input type="email" id="correo">
+        </label><br><br>
+        <label>Edad:<br>
+            <input type="number" id="edad">
+        </label><br><br>
+        <button type="submit">Enviar</button>
+    </form>
+    <p id="mensaje"></p>
+</div>
+
+<script src="two.js"></script>
+
+</body>
+</html>

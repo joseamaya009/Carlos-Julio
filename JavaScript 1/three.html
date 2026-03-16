@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nivel 3 - Intermedio avanzado</title>
+
+<style>
+.container{
+    background: white;
+    width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+    <!-- 7 -->
+    <h1>7. Calculadora básica</h1>
+    <input type="number" id="n1">
+    <input type="number" id="n2">
+    <div class="botones">
+        <button class="op" data-op="+">+</button>
+        <button class="op" data-op="-">-</button>
+        <button class="op" data-op="*">*</button>
+        <button class="op" data-op="/">/</button>
+    </div>
+    <p id="resultado"></p>
+    <script src="three.js"></script>
+</div>
+
+<div class="container">
+    <!-- 8 -->
+    <h1>8. Eliminación de elementos de lista</h1>
+    <input type="text" id="itemInput" placeholder="Escribir tarea">
+    <button id="btnAgregar">Agregar</button>
+    <ul id="lista"></ul>
+</div>
+
+<div class="container">
+    <!-- 9 -->
+    <h1>9. Temporizador</h1>
+    <input type="number" id="segundos" placeholder="Segundos">
+    <button id="btnIniciar">Iniciar</button>
+    <button id="btnDetener">Detener</button>
+    <button id="btnReiniciar">Reiniciar</button>
+    <p id="tiempoRestante"></p>
+</div>
+
+<script src="js/three.js"></script>
+
+</body>
+</html>
